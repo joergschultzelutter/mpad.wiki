@@ -1,3 +1,4 @@
-# Roadmap
+# Releases
 
-* OpenWeatherMap have decided to retire their free 2.5 API; migrating wx code to the free Norwegian weather forecast services API
+* 0.60 - migration from OpenWeatherMap 2.5 OneCall API to Met.no API
+* 0.61 - Crash handler update; fixed missing import
